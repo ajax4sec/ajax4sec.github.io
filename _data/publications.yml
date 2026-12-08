@@ -1,0 +1,366 @@
+# Publications migrated from the uploaded _pages/about.md.
+# Keep author order and corresponding-author flags exactly as supplied.
+# Years for python-semantic-fuzzing-2026, lgbroot-2023, pypi-impact-2023,
+# and supply-chain-report-2023 follow the original HTML year-group comments.
+# The supply-chain report's volume title is 2021-2022; its original group is 2023.
+# Jia Yan appears twice in malware-label-bias-2022 in the source; retained for review.
+# Local Paper URLs were matched against the first page of the bundled PDFs.
+# Only real resources are listed. Add a link only when its destination is available.
+
+- id: arituzz-2026
+  title: Arithmetic-aware Targeted Fuzzing for Integer Overflow Vulnerability Detection in Virtual Devices.
+  authors:
+  - name: Zhenghao Li
+  - name: Xiangkun Jia
+  - name: Jia Yan
+  - name: Purui Su
+  year: 2026
+  venue: The 42nd International Conference on Software Maintenance and Evolution
+  venue_short: ICSME
+  classification: CCF-B
+  selected: false
+  topics:
+  - fuzzing
+  links:
+  - label: Code
+    url: https://github.com/TCA-ISCAS/AriTuzz-icsme-2026
+- id: python-semantic-fuzzing-2026
+  title: Python Semantic Fuzzing Solution for API Interaction.
+  authors:
+  - name: Zhenghao Li
+  - name: Xincheng Yan
+  - name: Jigang Wang
+  - name: Xiangkun Jia
+  - name: Purui Su
+  year: 2026
+  venue: Chinese Journal of Electronics
+  venue_short: CJE
+  classification: CCF-T1
+  selected: false
+  topics:
+  - fuzzing
+  links: []
+  language: in Chinese
+- id: mulcotaint-2026
+  title: 'MulcoTaint: Towards Efficient Multi-tag Dynamic Taint Analysis via Hardware/Software Co-design.'
+  authors:
+  - name: Bing Qi
+  - name: Yi Yang
+  - name: Xiangkun Jia
+  - name: Zhengpin Qian
+  - name: Huafeng Huang
+  - name: Purui Su
+  year: 2026
+  venue: The 35th USENIX Security Symposium
+  venue_short: USENIX Security
+  classification: CCF-A
+  selected: true
+  topics:
+  - analysis
+  links:
+  - label: Data
+    url: https://github.com/TCA-ISCAS/MulcoTaint-UsenixSec-2026
+- id: promefuzz-2025
+  title: 'PromeFuzz: A Knowledge-Driven Approach to Fuzzing Harness Generation with Large Language Models.'
+  authors:
+  - name: Yuwei Liu
+  - name: Junquan Deng
+  - name: Xiangkun Jia
+    corresponding: true
+  - name: Yanhao Wang
+  - name: Minghua Wang
+  - name: Lin Huang
+  - name: Tao Wei
+  - name: Purui Su
+  year: 2025
+  venue: The 32nd ACM Conference on Computer and Communications Security
+  venue_short: CCS
+  classification: CCF-A
+  selected: true
+  topics:
+  - fuzzing
+  links:
+  - label: Code
+    url: https://github.com/TCA-ISCAS/PromeFuzz-ccs-2025
+- id: packshield-2025
+  title: Towards Efficient C/C++ Vulnerability Impact Assessment in Package Management Systems.
+  authors:
+  - name: Zibo Wang
+  - name: Xiangkun Jia
+  - name: Jia Yan
+  - name: Yi Yang
+  - name: Huafeng Huang
+  - name: Purui Su
+  year: 2025
+  venue: The 27th International Conference on Information and Communications Security
+  venue_short: ICICS
+  classification: CCF-C
+  selected: true
+  topics:
+  - supply-chain
+  - analysis
+  links:
+  - label: Data
+    url: https://github.com/TCA-ISCAS/PackShield-icics-2025
+- id: airtaint-2024
+  title: 'AirTaint: Making Dynamic Taint Analysis Faster and Easier.'
+  authors:
+  - name: Qian Sang
+  - name: Yanhao Wang
+  - name: Yuwei Liu
+  - name: Xiangkun Jia
+    corresponding: true
+  - name: Tiffany Bao
+  - name: Purui Su
+    corresponding: true
+  year: 2024
+  venue: The 45th IEEE Symposium on Security and Privacy
+  venue_short: IEEE S&P
+  classification: CCF-A
+  selected: true
+  topics:
+  - analysis
+  links: []
+- id: afgen-2024
+  title: 'AFGen: Whole-Function Fuzzing for Applications and Libraries.'
+  authors:
+  - name: Yuwei Liu
+  - name: Yanhao Wang
+  - name: Xiangkun Jia
+  - name: Zheng Zhang
+  - name: Purui Su
+  year: 2024
+  venue: The 45th IEEE Symposium on Security and Privacy
+  venue_short: IEEE S&P
+  classification: CCF-A
+  selected: true
+  topics:
+  - fuzzing
+  links:
+  - label: Data
+    url: https://github.com/TCA-ISCAS/AFGen-sp-2024
+- id: lgbroot-2023
+  title: 'LGBRoot: Local Graph-Based Automated Vulnerability Root Causes Analysis.'
+  authors:
+  - name: Yuanping Yu
+  - name: Purui Su
+  - name: Huafeng Huang
+  - name: Xiangkun Jia
+  year: 2023
+  venue: Journal of Software
+  venue_short: JOS
+  classification: CCF-T1
+  selected: false
+  topics:
+  - analysis
+  links: []
+  language: in Chinese
+- id: pypi-impact-2023
+  title: A fine-grained assessment method of vulnerability impact scope for PyPI ecosystem.
+  authors:
+  - name: Zibo Wang
+  - name: Xiangkun Jia
+  - name: Lingyun Ying
+  - name: Purui Su
+  year: 2023
+  venue: Journal of Software
+  venue_short: JOS
+  classification: CCF-T1
+  selected: false
+  topics:
+  - supply-chain
+  - analysis
+  links: []
+  language: in Chinese
+- id: supply-chain-report-2023
+  title: Research Progress and Trends in Software Supply Chain Security.
+  authors:
+  - name: Xiangkun Jia
+  - name: Yuan Zhang
+  - name: Jia Yan
+  - name: Purui Su
+  - name: Min Yang
+  - name: Dengguo Feng
+  year: 2023
+  venue: 2021-2022 China Computer Science and Technology Development Report
+  venue_short: CCF Report
+  classification: ''
+  selected: false
+  topics:
+  - supply-chain
+  links:
+  - label: Online
+    url: https://dl.ccf.org.cn/article/detail.html?_ack=1&id=6476813273516032
+  language: in Chinese
+- id: malware-label-bias-2022
+  title: 'Understanding and Mitigating Label Bias in Malware Classification: An Empirical Study.'
+  authors:
+  - name: Jia Yan
+  - name: Xiangkun Jia
+  - name: Lingyun Ying
+  - name: Jia Yan
+  - name: Purui Su
+  year: 2022
+  venue: The 22nd IEEE International Conference on Software Quality, Reliability and Security
+  venue_short: QRS
+  classification: CCF-C
+  selected: false
+  topics:
+  - malware
+  links: []
+- id: ditdetector-2022
+  title: 'DitDetector: Bimodal Learning based on Deceptive Image and Text for Macro Malware Detection.'
+  authors:
+  - name: Jia Yan
+  - name: Ming Wan
+  - name: Xiangkun Jia
+  - name: Lingyun Ying
+  - name: Purui Su
+  - name: Zhanyi Wang
+  year: 2022
+  venue: The Annual Computer Security Applications Conference
+  venue_short: ACSAC
+  classification: CCF-B
+  selected: false
+  topics:
+  - malware
+  links:
+  - label: Code
+    url: https://github.com/TCA-ISCAS/DitDetector
+- id: htfuzz-2022
+  title: 'HTFuzz: Heap Operation Sequence Sensitive Fuzzing.'
+  authors:
+  - name: Yuanping Yu
+  - name: Xiangkun Jia
+  - name: Yuwei Liu
+  - name: Yanhao Wang
+  - name: Qian Sang
+  - name: Chao Zhang
+  - name: Purui Su
+  year: 2022
+  venue: The 38th IEEE/ACM International Conference on Automated Software Engineering
+  venue_short: ASE
+  classification: CCF-A
+  selected: true
+  topics:
+  - fuzzing
+  links:
+  - label: Code
+    url: https://github.com/TCA-ISCAS/HTFuzz
+- id: write-what-where-2022
+  title: Automatic exploitation generation method of write-what-where vulnerability.
+  authors:
+  - name: Huafeng Huang
+  - name: Purui Su
+  - name: Yi Yang
+  - name: Xiangkun Jia
+  year: 2022
+  venue: Journal on Communications, Vol. 43, No. 1
+  venue_short: JOC
+  classification: CCF-T1
+  selected: false
+  topics:
+  - analysis
+  links: []
+  language: in Chinese
+- id: instruguard-2021
+  title: 'InstruGuard: Find and Fix Instrumentation Errors for Coverage-based Greybox Fuzzing.'
+  authors:
+  - name: Yuwei Liu
+  - name: Yanhao Wang
+  - name: Purui Su
+  - name: Yuanping Yu
+  - name: Xiangkun Jia
+    corresponding: true
+  year: 2021
+  venue: The 37th IEEE/ACM International Conference on Automated Software Engineering
+  venue_short: ASE
+  classification: CCF-A
+  selected: false
+  topics:
+  - fuzzing
+  - analysis
+  links:
+  - label: Paper
+    url: /old-version/papers/ASE_2021.pdf
+  - label: Code
+    url: https://github.com/TCA-ISCAS/InstruGuard
+- id: tortoisefuzz-2020
+  title: 'Not All Coverage Measurements Are Equal: Fuzzing by Coverage Accounting for Input Prioritization.'
+  authors:
+  - name: Yanhao Wang
+  - name: Xiangkun Jia
+  - name: Yuwei Liu
+  - name: Kyle Zeng
+  - name: Tiffany Bao
+  - name: Dinghao Wu
+  - name: Purui Su
+  year: 2020
+  venue: The Network and Distributed System Security Symposium
+  venue_short: NDSS
+  classification: CCF-A
+  selected: true
+  topics:
+  - fuzzing
+  links:
+  - label: Paper
+    url: /old-version/papers/ndss20-fall-paper422.pdf
+  - label: Code
+    url: https://github.com/TCA-ISCAS/TortoiseFuzz
+- id: heap-overflow-2017
+  title: Towards Efficient Heap Overflow Discovery.
+  authors:
+  - name: Xiangkun Jia
+  - name: Chao Zhang
+  - name: Purui Su
+  - name: Yi Yang
+  - name: Huafeng Huang
+  - name: Dengguo Feng
+  year: 2017
+  venue: The 26th USENIX Security Symposium
+  venue_short: USENIX Security
+  classification: CCF-A
+  selected: true
+  topics:
+  - fuzzing
+  links:
+  - label: Paper
+    url: /old-version/papers/sec17-jia.pdf
+- id: crash-assessment-2017
+  title: Automatically assessing crashes from heap overflows.
+  authors:
+  - name: Liang He
+  - name: Yan Cai
+  - name: Hong Hu
+  - name: Purui Su
+  - name: Zhenkai Liang
+  - name: Yi Yang
+  - name: Huafeng Huang
+  - name: Jia Yan
+  - name: Xiangkun Jia
+  - name: Dengguo Feng
+  year: 2017
+  venue: The 32nd IEEE/ACM International Conference on Automated Software Engineering
+  venue_short: ASE
+  classification: CCF-A
+  selected: false
+  topics:
+  - analysis
+  links:
+  - label: Paper
+    url: /old-version/papers/ASE2017.pdf
+- id: protocol-implementation-2014
+  title: Safety analysis and evaluation of security protocol implementation.
+  authors:
+  - name: Xiangkun Jia
+  - name: Jia Yan
+  - name: Purui Su
+  year: 2014
+  venue: Bulletin of Chinese Association for Cryptologic Research, Issue 6
+  venue_short: CACR Bulletin
+  classification: ''
+  selected: false
+  topics:
+  - analysis
+  links: []
+  language: in Chinese

@@ -1,0 +1,46 @@
+---
+layout: default
+title: Publications
+description: Publications by Xiangkun Jia on program analysis, fuzzing, software supply chain security, and malware analysis.
+permalink: /publications/
+---
+
+<div class="container publications-page">
+<header class="page-heading">
+  <p class="eyebrow">Research output</p>
+  <h1>Publications</h1>
+  <p>A complete list, organized by year.</p>
+</header>
+
+<div class="publication-tools">
+  <div class="publication-search">
+    <label for="publication-search">Search publications</label>
+    <input type="search" id="publication-search" placeholder="Title, author, venue, or year" autocomplete="off" aria-controls="publication-list">
+  </div>
+  <div class="publication-filters" role="group" aria-label="Filter publications by research topic">
+    <button class="filter-button" type="button" data-filter="all" aria-pressed="true" aria-controls="publication-list">All topics</button>
+    <button class="filter-button" type="button" data-filter="fuzzing" aria-pressed="false" aria-controls="publication-list">Fuzzing</button>
+    <button class="filter-button" type="button" data-filter="analysis" aria-pressed="false" aria-controls="publication-list">Program analysis</button>
+    <button class="filter-button" type="button" data-filter="supply-chain" aria-pressed="false" aria-controls="publication-list">Supply chain</button>
+    <button class="filter-button" type="button" data-filter="malware" aria-pressed="false" aria-controls="publication-list">Malware</button>
+  </div>
+</div>
+
+<div class="publication-list-meta">
+  <p id="publication-count" role="status" aria-live="polite" aria-atomic="true">{{ site.data.publications.size }} publications</p>
+  <p class="author-note"><sup>*</sup> Corresponding author</p>
+</div>
+<p id="publication-empty" class="empty-state" hidden>No publications match your search. Try another keyword or topic.</p>
+
+<div id="publication-list">
+  {% assign publications_by_year = site.data.publications | group_by: "year" | sort: "name" | reverse %}
+  {% for year in publications_by_year %}
+  <section class="publication-year" data-year-group="{{ year.name }}" aria-labelledby="year-{{ year.name }}">
+    <h2 class="publication-year__heading" id="year-{{ year.name }}">{{ year.name }}</h2>
+    <div class="publication-year__items">
+      {% for paper in year.items %}{% include publication.html paper=paper %}{% endfor %}
+    </div>
+  </section>
+  {% endfor %}
+</div>
+</div>

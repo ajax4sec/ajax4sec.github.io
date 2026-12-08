@@ -1,0 +1,21 @@
+{% assign paper = include.paper %}
+{% assign author_names = paper.authors | map: "name" | join: ", " %}
+{% capture search_text %}{{ paper.title }} {{ author_names }} {{ paper.venue }} {{ paper.venue_short }} {{ paper.year }} {{ paper.classification }}{% endcapture %}
+<article class="publication" id="{{ paper.id | escape }}" aria-labelledby="title-{{ paper.id | escape }}" data-year="{{ paper.year }}" data-topics="{{ paper.topics | join: ' ' | escape }}" data-search="{{ search_text | strip | downcase | escape }}">
+  <aside class="publication__venue" aria-label="Venue and year">
+    <span class="publication__venue-name">{{ paper.venue_short | escape }}</span>
+    <span class="publication__year">{{ paper.year }}</span>
+  </aside>
+  <div class="publication__body">
+    <h3 class="publication__title" id="title-{{ paper.id | escape }}">{{ paper.title | escape }}</h3>
+    <p class="publication__authors">{% for author in paper.authors %}{% if author.name == site.author.name %}<strong>{{ author.name | escape }}</strong>{% else %}{{ author.name | escape }}{% endif %}{% if author.corresponding %}<sup class="corresponding-author" title="Corresponding author" aria-label="Corresponding author">*</sup>{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</p>
+    <p class="publication__meta"><span>{{ paper.venue | escape }}, {{ paper.year }}</span>{% if paper.classification and paper.classification != "" %}<span class="publication__classification">{{ paper.classification | escape }}</span>{% endif %}{% if paper.language %}<span class="publication__language">{{ paper.language | escape }}</span>{% endif %}</p>
+    {% if paper.links.size > 0 %}
+    <div class="publication__links" aria-label="Publication resources">
+      {% for link in paper.links %}{% if link.url and link.url != "" %}{% assign first_character = link.url | slice: 0, 1 %}
+      <a class="resource-link" href="{% if first_character == '/' %}{{ link.url | relative_url }}{% else %}{{ link.url | escape }}{% endif %}" aria-label="{{ link.label | escape }} for {{ paper.title | escape }}">{{ link.label | escape }}</a>
+      {% endif %}{% endfor %}
+    </div>
+    {% endif %}
+  </div>
+</article>

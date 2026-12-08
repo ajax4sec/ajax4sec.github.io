@@ -1,164 +1,68 @@
-# Welcome to Jekyll!
-#
-# This config file is meant for settings that affect your entire site, values
-# which you are expected to set up once and rarely need to edit after that.
-# For technical reasons, this file is *NOT* reloaded automatically when you use
-# `jekyll serve`. If you change this file, please restart the server process.
+# For a project site, set baseurl to "/repository-name".
+title: Xiangkun Jia
+description: Xiangkun Jia is an Associate Professor at ISCAS, researching program analysis, fuzzing, patch analysis, and software supply chain security.
+url: https://ajax4sec.github.io
+baseurl: ''
+repository: ajax4sec/ajax4sec.github.io
+timezone: Asia/Shanghai
+encoding: utf-8
 
-# Site Settings
-title                    : "Xiangkun Jia"
-description              : ""
-repository               : "ajax4sec/ajax4sec.github.io"
-google_scholar_stats_use_cdn : true
-
-# google analytics
-google_analytics_id      :  # get google_analytics_id from https://analytics.google.com/analytics/
-
-# SEO Related
-google_site_verification :  # get google_site_verification from https://search.google.com/search-console/about
-bing_site_verification   :  # get bing_site_verification from https://www.bing.com/webmasters/about
-baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.baidu.com/login/index?u=/site/index
-
-# Site Author
 author:
-  name             : "Xiangkun Jia"
-  avatar           : "images/jia3.jpg"
-  bio              : "贾相堃"
-  location         : "Beijing, China"
-  employer         :
-  pubmed           : 
-  googlescholar    : #"https://scholar.google.com/citations?user=YOUR_GOOGLE_SCHOLAR_ID"
-  email            : "xiangkun@iscas.ac.cn"
-  email2            : #"xiangkun@iscas.ac.cn"
-  researchgate     :  # e.g., "https://www.researchgate.net/profile/yourprofile"
-  uri              :
-  bitbucket        :
-  codepen          :
-  dribbble         :
-  flickr           :
-  facebook         :
-  foursquare       :
-  github           : # e.g., "github username"
-  google_plus      :
-  keybase          :
-  instagram        :
-  impactstory      : # e.g., "https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
-  lastfm           :
-  linkedin         : # e.g., "linkedin username"
-  dblp             : # e.g., "https://dblp.org/pid/xx/xxxx.html"
-  orcid            : # e.g., "https://orcid.org/xxxx"
-  pinterest        :
-  soundcloud       :
-  stackoverflow    : # http://stackoverflow.com/users/123456/username
-  steam            :
-  tumblr           :
-  twitter          : 
-  vine             :
-  weibo            :
-  xing             :
-  youtube          :
-  wikipedia        :
+  name: Xiangkun Jia
+  native_name: 贾相堃
+  avatar: /images/jia3.jpg
+  location: Beijing, China
+  email: xiangkun@iscas.ac.cn
+  github: ajax4sec
+  # Optional links appear only when populated with a real URL.
+  googlescholar: ''
+  dblp: ''
+  cv: ''
 
+google_analytics_id: ''
 
-# Reading Files
 include:
-  - .htaccess
   - _pages
-  - files
 exclude:
+  - .github
+  - .bundle
+  - .sass-cache
+  - .jekyll-cache
   - docs
   - google_scholar_crawler
-  - "*.sublime-project"
-  - "*.sublime-workspace"
-  - .asset-cache
-  - .bundle
-  - .jekyll-assets-cache
-  - .sass-cache
-  - .github
-  - CHANGELOG
-  - Capfile
+  - vendor
+  - node_modules
+  - scripts
   - Gemfile
-  - Gruntfile.js
+  - Gemfile.lock
   - LICENSE
-  - README
-  - Rakefile
+  - README.md
+  - DEPLOY.md
+  - CHANGELOG.md
+  - run_server.sh
+  - assets/css/main.scss
+  - assets/css/academicons.css
+  - assets/css/collapse.css
   - assets/js/_main.js
+  - assets/js/main.min.js
+  - assets/js/collapse.js
   - assets/js/plugins
   - assets/js/vendor
-  - config
-  - gulpfile.js
-  - log
-  - node_modules
-  - package.json
-  - tmp
-  - vendor
-keep_files:
-  - .git
-  - .svn
-encoding: "utf-8"
-markdown_ext: "markdown,mkdown,mkdn,mkd,md"
 
-
-# Conversion
 markdown: kramdown
-highlighter: rouge
-lsi: false
-excerpt_separator: "\n\n"
-incremental: false
-
-
-# Markdown Processing
 kramdown:
   input: GFM
   hard_wrap: false
-  auto_ids: true
-  footnote_nr: 1
-  entity_output: as_char
-  toc_levels: 1..6
-  smart_quotes: lsquo,rsquo,ldquo,rdquo
-  enable_coderay: false
 
-# Defaults
 defaults:
-  # _pages
   - scope:
-      path: ""
+      path: ''
       type: pages
     values:
       layout: default
-      author_profile: true
 
-
-# Sass/SCSS
-sass:
-  sass_dir: _sass
-  style: compressed # http://sass-lang.com/documentation/file.SASS_REFERENCE.html#output_style
-
-
-# Outputting
-permalink: /:categories/:title/
-timezone: Asia/Shanghai # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
-
-
-# Plugins
 plugins:
-  - jekyll-paginate
   - jekyll-sitemap
-  - jekyll-gist
-  - jekyll-feed
   - jekyll-redirect-from
-# mimic GitHub Pages with --safe
-whitelist:
-  - jekyll-paginate
-  - jekyll-sitemap
-  - jekyll-gist
-  - jekyll-feed
-  - jemoji
 
-
-# HTML Compression
-# - http://jch.penibelst.de/
-compress_html:
-  clippings: all
-  ignore:
-    envs: development
+strict_front_matter: true
