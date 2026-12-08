@@ -15,7 +15,7 @@ redirect_from:
       <p class="hero-role">Associate Professor</p>
       <p class="hero-affiliation">Institute of Software, Chinese Academy of Sciences</p>
       <p class="hero-intro">I study how to understand software behavior, discover vulnerabilities, and assess security risks through <strong>program analysis</strong>, <strong>fuzzing</strong>, and <strong>patch and software supply chain analysis</strong>. My work is supported by NSFC, CAS, and industry partners including Huawei and Ant Group.</p> 
-      <p class="hero-bio">I obtained my B.E. degree in Information Security from Harbin Institute of Technology (HIT) in 2012. During college, I was transferred to Feng Chia University (Taiwan) in 2010. I obtained my Ph.D. degree from the TCA lab at <a href="http://english.is.cas.cn/"> Institute of Software Chinese Academy of Sciences (ISCAS) </a> in 2012-2018, was co-advised by Professor <a href="https://people.ucas.ac.cn/~purui"> Purui Su </a> and Professor <a href="https://casad.cas.cn/ysxx2022/ysmd/xxjs/201911/t20191121_4724697.html"> Dengguo Feng </a>. After, I worked as a Postdoc at the Software Systems Security lab headed by Professor <a href="https://faculty.ist.psu.edu/wu/">Dinghao Wu</a> in The Pennsylvania State University (PSU) in 2018-2019.<br>. </p>
+      <p class="hero-bio">I obtained my B.E. degree in Information Security from Harbin Institute of Technology (HIT) in 2012. During college, I was transferred to Feng Chia University (Taiwan) in 2010. I obtained my Ph.D. degree from the TCA lab at <a href="http://english.is.cas.cn/"> Institute of Software Chinese Academy of Sciences (ISCAS) </a> in 2012-2018, was co-advised by Professor <a href="https://people.ucas.ac.cn/~purui"> Purui Su </a> and Professor <a href="https://casad.cas.cn/ysxx2022/ysmd/xxjs/201911/t20191121_4724697.html"> Dengguo Feng </a>. After, I worked as a Postdoc at the Software Systems Security lab headed by Professor <a href="https://faculty.ist.psu.edu/wu/">Dinghao Wu</a> in The Pennsylvania State University (PSU) in 2018-2019.</p>
       <div class="profile-links" aria-label="Profile links">
         <!-- <a class="button button-primary" href="mailto:{{ site.author.email }}">Email me <span aria-hidden="true">↗</span></a> -->
         <a class="text-link" href="{{ '/publications/' | relative_url }}">Publications <span aria-hidden="true">→</span></a>
@@ -60,7 +60,8 @@ redirect_from:
     <span class="legacy-anchor" id="-publications" aria-hidden="true"></span>
     <div class="section-heading">
       <div><h2 id="selected-title">Selected publications</h2>
-      <!-- <p>Representative work across my research interests.</p></div> -->
+      <!-- <p>Representative work across my research interests.</p>-->
+      </div> 
       <a class="text-link section-action" href="{{ '/publications/' | relative_url }}">All publications <span aria-hidden="true">→</span></a>
     </div>
     <div class="publication-list">
