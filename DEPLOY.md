@@ -115,7 +115,7 @@ python3 scripts/check_site.py _site
       url: 'https://example.com/replace-with-real-paper-url'
 ```
 
-示例内容仅用于说明字段，发布前需换成真实信息。`id` 必须唯一；`selected: true` 会使论文出现在首页。首页沿用数据文件的排列顺序，完整列表自动按年份倒序分组。`topics` 可多选 `fuzzing`、`analysis`、`supply-chain`、`malware`。没有资源时使用 `links: []`，不需要填写占位链接。
+示例内容仅用于说明字段，发布前需换成真实信息。`id` 必须唯一；`selected: true` 会使论文出现在首页。首页沿用数据文件的排列顺序，完整列表自动按年份倒序分组。`topics` 可多选 `fuzzing`、`analysis`、`vulnerability`、`malware`。没有资源时使用 `links: []`，不需要填写占位链接。
 
 Google Scholar、DBLP 和 CV 在 `_config.yml` 中留为空值，填写真实地址后才显示。旧版 CV 未作为当前简历推荐。新闻数据默认为空；填写实际动态后首页自动出现 News，并显示最新 5 条。
 

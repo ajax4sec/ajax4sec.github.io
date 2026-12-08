@@ -1,12 +1,12 @@
 - title: Program Analysis
-  number: '01'
+  number: '1'
   description: Understanding program behavior through efficient dynamic analysis and taint tracking.
   topic: analysis
-- title: Fuzzing & Automated Testing
-  number: '02'
+- title: Fuzzing
+  number: '2'
   description: Improving code exploration and vulnerability discovery through automated test generation and fuzzing.
   topic: fuzzing
-- title: Patch & Supply Chain Security
-  number: '03'
+- title: Vulnerability Analysis
+  number: '3'
   description: Analyzing patches, dependencies, and vulnerability impact to assess software security risks.
-  topic: supply-chain
+  topic: vulnerability

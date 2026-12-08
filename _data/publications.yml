@@ -97,7 +97,7 @@
   classification: CCF-C
   selected: true
   topics:
-  - supply-chain
+  - vulnerability
   - analysis
   links:
   - label: Data
@@ -168,7 +168,7 @@
   classification: CCF-T1
   selected: false
   topics:
-  - supply-chain
+  - vulnerability
   - analysis
   links: []
   language: in Chinese
@@ -187,7 +187,7 @@
   classification: ''
   selected: false
   topics:
-  - supply-chain
+  - vulnerability
   links:
   - label: Online
     url: https://dl.ccf.org.cn/article/detail.html?_ack=1&id=6476813273516032
