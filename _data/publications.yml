@@ -24,7 +24,7 @@
   classification: CCF-A
   selected: true
   topics:
-  - analysis
+  - vulnerability
   links:
   - label: 
     url: 
@@ -45,7 +45,7 @@
   classification: CCF-B
   selected: false
   topics:
-  - analysis
+  - vulnerability
   links:
   - label: 
     url:
