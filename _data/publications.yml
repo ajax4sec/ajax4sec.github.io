@@ -6,7 +6,49 @@
 # Jia Yan appears twice in malware-label-bias-2022 in the source; retained for review.
 # Local Paper URLs were matched against the first page of the bundled PDFs.
 # Only real resources are listed. Add a link only when its destination is available.
-
+- id: JanuSafe-2027
+  title: JanuSafe: Detecting Cross-Language Semantic Violations in Rust FFI Wrappers for C/C++ Libraries.
+  authors:
+  - name: Shu Zhang
+  - name: Renyi Zhao
+  - name: Junquan Deng
+  - name: Xiangkun Jia
+  - name: Jia Yan
+  - name: Minghua Wang
+  - name: Lin Huang
+  - name: Yuwei Liu
+  - name: Purui Su
+  year: 2027
+  venue:  The 49th International Conference on Software Engineering
+  venue_short: ICSE
+  classification: CCF-A
+  selected: true
+  topics:
+  - analysis
+  links:
+  - label: 
+    url: 
+- id: ZephyruSafe-2026
+  title: Gone with the Unwind: Detecting Exception Safety Violations in Rust.
+  authors:
+  - name: Shu Zhang
+  - name: Yian Wang
+  - name: Renyi Zhao
+  - name: Yichen Shu
+  - name: Jingwen Zhao
+  - name: Xiangkun Jia
+  - name: Jia Yan
+  - name: Purui Su
+  year: 2027
+  venue: The 34th IEEE International Conference on Software Analysis, Evolution and Reengineering
+  venue_short: SANER
+  classification: CCF-B
+  selected: false
+  topics:
+  - analysis
+  links:
+  - label: 
+    url:
 - id: arituzz-2026
   title: Arithmetic-aware Targeted Fuzzing for Integer Overflow Vulnerability Detection in Virtual Devices.
   authors:
