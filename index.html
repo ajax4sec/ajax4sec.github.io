@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="en">
+  <head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Xiangkun Jia · Software Security &amp; Program Analysis</title>
+
+<meta name="description" content="Xiangkun Jia is an Associate Professor at ISCAS, working on program analysis, fuzzing, patch analysis, and software supply chain security.">
+<meta name="author" content="Xiangkun Jia">
+<meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="https://ajax4sec.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Xiangkun Jia">
+<meta property="og:title" content="Xiangkun Jia">
+<meta property="og:description" content="Xiangkun Jia is an Associate Professor at ISCAS, working on program analysis, fuzzing, patch analysis, and software supply chain security.">
+<meta property="og:url" content="https://ajax4sec.github.io/">
+<meta property="og:image" content="https://ajax4sec.github.io/images/jia3.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="/assets/css/site.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+  <nav class="site-nav container" aria-label="Main navigation">
+    <a class="site-brand" href="/">Xiangkun Jia<span class="brand-period" aria-hidden="true">.</span></a>
+    <button class="nav-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false">Menu</button>
+    <ul class="nav-links" id="primary-navigation">
+      
+      <li><a href="/#about-me">About</a></li>
+      
+      <li><a href="/#research">Research</a></li>
+      
+      <li><a href="/publications/">Publications</a></li>
+      
+      <li><a href="/#academic-services">Services</a></li>
+      
+    </ul>
+  </nav>
+</header>
+
+    <main id="main" class="site-main" tabindex="-1">
+<div class="container">
+  <section class="hero" id="about-me" aria-labelledby="profile-name">
+    <div class="hero-copy">
+      <p class="eyebrow">Software security &amp; engineering</p>
+      <h1 id="profile-name">Xiangkun Jia <span lang="zh-CN">贾相堃</span></h1>
+      <p class="hero-role">Associate Professor</p>
+      <p class="hero-affiliation">Institute of Software, Chinese Academy of Sciences</p>
+      <p class="hero-intro">I study how to understand software behavior, discover vulnerabilities, and assess security risks through <strong>program analysis</strong>, <strong>fuzzing</strong>, and <strong>patch and software supply chain analysis</strong>. My work is supported by NSFC, CAS, and industry partners including Huawei and Ant Group.</p> 
+      <p class="hero-bio">I obtained my B.E. degree in Information Security from Harbin Institute of Technology (HIT) in 2012. During college, I was transferred to Feng Chia University (Taiwan) in 2010. I obtained my Ph.D. degree from the TCA lab at <a href="http://english.is.cas.cn/"> Institute of Software Chinese Academy of Sciences (ISCAS) </a> in 2012-2018, was co-advised by Professor <a href="https://people.ucas.ac.cn/~purui"> Purui Su </a> and Professor <a href="https://casad.cas.cn/ysxx2022/ysmd/xxjs/201911/t20191121_4724697.html"> Dengguo Feng </a>. After, I worked as a Postdoc at the Software Systems Security lab headed by Professor <a href="https://faculty.ist.psu.edu/wu/">Dinghao Wu</a> in The Pennsylvania State University (PSU) in 2018-2019.</p>
+      <div class="profile-links" aria-label="Profile links">
+        <!-- <a class="button button-primary" href="mailto:xiangkun@iscas.ac.cn">Email me <span aria-hidden="true">↗</span></a> -->
+        <a class="text-link" href="/publications/">Publications <span aria-hidden="true">→</span></a>
+        <a class="text-link" href="https://github.com/ajax4sec">GitHub <span aria-hidden="true">↗</span></a>
+        
+        
+        
+      </div>
+    </div>
+    <figure class="hero-photo">
+      <img src="/images/jia3.jpg" alt="Portrait of Xiangkun Jia" width="916" height="1176" fetchpriority="high">
+      <figcaption>Beijing, China</figcaption>
+    </figure>
+  </section>
+
+  <!-- <details class="background-details">
+    <summary>Academic background &amp; affiliations <span class="details-hint">Education, experience, and memberships</span></summary>
+    <div class="background-content">
+      <p>I received my Ph.D. from the TCA lab at ISCAS, where I studied from 2012 to 2018, advised by <a href="https://people.ucas.ac.cn/~purui">Prof. Purui Su</a> and <a href="https://casad.cas.cn/ysxx2022/ysmd/xxjs/201911/t20191121_4724697.html">Prof. Dengguo Feng</a>. From 2018 to 2019, I was a postdoctoral researcher in the Software Systems Security Lab at The Pennsylvania State University, working with <a href="https://faculty.ist.psu.edu/wu/">Prof. Dinghao Wu</a>.</p>
+      <p>I received my B.E. in Information Security from Harbin Institute of Technology in 2012 and studied at Feng Chia University in Taiwan in 2010. I am a CCF Senior Member and a member of CAAI, ACM, and IEEE.</p>
+    </div>
+  </details> -->
+
+  <section class="content-section research-section" id="research" aria-labelledby="research-title">
+    <div class="section-heading">
+      <h2 id="research-title">Research directions</h2>
+      <!-- <p>Understanding software. Improving security.</p> -->
+    </div>
+    <div class="research-grid">
+      
+      <article class="research-area">
+        <span class="research-number" aria-hidden="true"></span>
+        <h3>Program Analysis</h3>
+        <p>Understanding program behavior through efficient dynamic analysis and taint tracking.</p>
+        <a href="/publications/?topic=analysis">Related work <span aria-hidden="true">→</span><span class="visually-hidden"> in Program Analysis</span></a>
+      </article>
+      
+      <article class="research-area">
+        <span class="research-number" aria-hidden="true"></span>
+        <h3>Fuzzing</h3>
+        <p>Improving code exploration and vulnerability discovery through automated test generation and fuzzing.</p>
+        <a href="/publications/?topic=fuzzing">Related work <span aria-hidden="true">→</span><span class="visually-hidden"> in Fuzzing</span></a>
+      </article>
+      
+      <article class="research-area">
+        <span class="research-number" aria-hidden="true"></span>
+        <h3>Vulnerability Analysis</h3>
+        <p>Analyzing patches, dependencies, and vulnerability impact to assess software security risks.</p>
+        <a href="/publications/?topic=vulnerability">Related work <span aria-hidden="true">→</span><span class="visually-hidden"> in Vulnerability Analysis</span></a>
+      </article>
+      
+    </div>
+  </section>
+
+  <section class="content-section" id="publications" aria-labelledby="selected-title">
+    <span class="legacy-anchor" id="-publications" aria-hidden="true"></span>
+    <div class="section-heading">
+      <div><h2 id="selected-title">Selected publications</h2>
+      <!-- <p>Representative work across my research interests.</p>-->
+      </div> 
+      <a class="text-link section-action" href="/publications/">All publications <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="publication-list">
+      
+      
+
+
+<article class="publication" id="JanuSafe-2027" aria-labelledby="title-JanuSafe-2027" data-year="2027" data-topics="vulnerability" data-search="janusafe: detecting cross-language semantic violations in rust ffi wrappers for c/c++ libraries. shu zhang, renyi zhao, junquan deng, xiangkun jia, jia yan, minghua wang, lin huang, yuwei liu, purui su the 49th international conference on software engineering icse 2027 ccf-a">
+  <aside class="publication__venue" aria-label="Venue and year">
+    <span class="publication__venue-name">ICSE</span>
+    <span class="publication__year">2027</span>
+  </aside>
+  <div class="publication__body">
+    <h3 class="publication__title" id="title-JanuSafe-2027">JanuSafe: Detecting Cross-Language Semantic Violations in Rust FFI Wrappers for C/C++ Libraries.</h3>
+    <p class="publication__authors">Shu Zhang, Renyi Zhao, Junquan Deng, <strong>Xiangkun Jia</strong>, Jia Yan, Minghua Wang, Lin Huang, Yuwei Liu, Purui Su</p>
+    <p class="publication__meta"><span>The 49th International Conference on Software Engineering, 2027</span><span class="publication__classification">CCF-A</span></p>
+    
+  </div>
+</article>
+
+
+
+<article class="publication" id="mulcotaint-2026" aria-labelledby="title-mulcotaint-2026" data-year="2026" data-topics="analysis" data-search="mulcotaint: towards efficient multi-tag dynamic taint analysis via hardware/software co-design. bing qi, yi yang, xiangkun jia, zhengpin qian, huafeng huang, purui su the 35th usenix security symposium usenix security 2026 ccf-a">
+  <aside class="publication__venue" aria-label="Venue and year">
+    <span class="publication__venue-name">USENIX Security</span>
+    <span class="publication__year">2026</span>
+  </aside>
+  <div class="publication__body">
+    <h3 class="publication__title" id="title-mulcotaint-2026">MulcoTaint: Towards Efficient Multi-tag Dynamic Taint Analysis via Hardware/Software Co-design.</h3>
+    <p class="publication__authors">Bing Qi, Yi Yang, <strong>Xiangkun Jia</strong>, Zhengpin Qian, Huafeng Huang, Purui Su</p>
+    <p class="publication__meta"><span>The 35th USENIX Security Symposium, 2026</span><span class="publication__classification">CCF-A</span></p>
+    
+    <div class="publication__links" aria-label="Publication resources">
+      
+      <a class="resource-link" href="https://github.com/TCA-ISCAS/MulcoTaint-UsenixSec-2026" aria-label="Data for MulcoTaint: Towards Efficient Multi-tag Dynamic Taint Analysis via Hardware/Software Co-design.">Data</a>
+      
+    </div>
+    
+  </div>
+</article>
+
+
+
+<article class="publication" id="promefuzz-2025" aria-labelledby="title-promefuzz-2025" data-year="2025" data-topics="fuzzing" data-search="promefuzz: a knowledge-driven approach to fuzzing harness generation with large language models. yuwei liu, junquan deng, xiangkun jia, yanhao wang, minghua wang, lin huang, tao wei, purui su the 32nd acm conference on computer and communications security ccs 2025 ccf-a">
+  <aside class="publication__venue" aria-label="Venue and year">
+    <span class="publication__venue-name">CCS</span>
+    <span class="publication__year">2025</span>
+  </aside>
+  <div class="publication__body">
+    <h3 class="publication__title" id="title-promefuzz-2025">PromeFuzz: A Knowledge-Driven Approach to Fuzzing Harness Generation with Large Language Models.</h3>
+    <p class="publication__authors">Yuwei Liu, Junquan Deng, <strong>Xiangkun Jia</strong><sup class="corresponding-author" title="Corresponding author" aria-label="Corresponding author">*</sup>, Yanhao Wang, Minghua Wang, Lin Huang, Tao Wei, Purui Su</p>
+    <p class="publication__meta"><span>The 32nd ACM Conference on Computer and Communications Security, 2025</span><span class="publication__classification">CCF-A</span></p>
+    
+    <div class="publication__links" aria-label="Publication resources">
+      
+      <a class="resource-link" href="https://github.com/TCA-ISCAS/PromeFuzz-ccs-2025" aria-label="Code for PromeFuzz: A Knowledge-Driven Approach to Fuzzing Harness Generation with Large Language Models.">Code</a>
+      
+    </div>
+    
+  </div>
+</article>
+
+
+
+<article class="publication" id="packshield-2025" aria-labelledby="title-packshield-2025" data-year="2025" data-topics="vulnerability analysis" data-search="towards efficient c/c++ vulnerability impact assessment in package management systems. zibo wang, xiangkun jia, jia yan, yi yang, huafeng huang, purui su the 27th international conference on information and communications security icics 2025 ccf-c">
+  <aside class="publication__venue" aria-label="Venue and year">
+    <span class="publication__venue-name">ICICS</span>
+    <span class="publication__year">2025</span>
+  </aside>
+  <div class="publication__body">
+    <h3 class="publication__title" id="title-packshield-2025">Towards Efficient C/C++ Vulnerability Impact Assessment in Package Management Systems.</h3>
+    <p class="publication__authors">Zibo Wang, <strong>Xiangkun Jia</strong>, Jia Yan, Yi Yang, Huafeng Huang, Purui Su</p>
+    <p class="publication__meta"><span>The 27th International Conference on Information and Communications Security, 2025</span><span class="publication__classification">CCF-C</span></p>
+    
+    <div class="publication__links" aria-label="Publication resources">
+      
+      <a class="resource-link" href="https://github.com/TCA-ISCAS/PackShield-icics-2025" aria-label="Data for Towards Efficient C/C++ Vulnerability Impact Assessment in Package Management Systems.">Data</a>
+      
+    </div>
+    
+  </div>
+</article>
+
+
+
+<article class="publication" id="airtaint-2024" aria-labelledby="title-airtaint-2024" data-year="2024" data-topics="analysis" data-search="airtaint: making dynamic taint analysis faster and easier. qian sang, yanhao wang, yuwei liu, xiangkun jia, tiffany bao, purui su the 45th ieee symposium on security and privacy ieee s&amp;p 2024 ccf-a">
+  <aside class="publication__venue" aria-label="Venue and year">
+    <span class="publication__venue-name">IEEE S&amp;P</span>
+    <span class="publication__year">2024</span>
+  </aside>
+  <div class="publication__body">
+    <h3 class="publication__title" id="title-airtaint-2024">AirTaint: Making Dynamic Taint Analysis Faster and Easier.</h3>
+    <p class="publication__authors">Qian Sang, Yanhao Wang, Yuwei Liu, <strong>Xiangkun Jia</strong><sup class="corresponding-author" title="Corresponding author" aria-label="Corresponding author">*</sup>, Tiffany Bao, Purui Su<sup class="corresponding-author" title="Corresponding author" aria-label="Corresponding author">*</sup></p>
+    <p class="publication__meta"><span>The 45th IEEE Symposium on Security and Privacy, 2024</span><span class="publication__classification">CCF-A</span></p>
+    
+  </div>
+</article>
+
+
+
+<article class="publication" id="afgen-2024" aria-labelledby="title-afgen-2024" data-year="2024" data-topics="fuzzing" data-search="afgen: whole-function fuzzing for applications and libraries. yuwei liu, yanhao wang, xiangkun jia, zheng zhang, purui su the 45th ieee symposium on security and privacy ieee s&amp;p 2024 ccf-a">
+  <aside class="publication__venue" aria-label="Venue and year">
+    <span class="publication__venue-name">IEEE S&amp;P</span>
+    <span class="publication__year">2024</span>
+  </aside>
+  <div class="publication__body">
+    <h3 class="publication__title" id="title-afgen-2024">AFGen: Whole-Function Fuzzing for Applications and Libraries.</h3>
+    <p class="publication__authors">Yuwei Liu, Yanhao Wang, <strong>Xiangkun Jia</strong>, Zheng Zhang, Purui Su</p>
+    <p class="publication__meta"><span>The 45th IEEE Symposium on Security and Privacy, 2024</span><span class="publication__classification">CCF-A</span></p>
+    
+    <div class="publication__links" aria-label="Publication resources">
+      
+      <a class="resource-link" href="https://github.com/TCA-ISCAS/AFGen-sp-2024" aria-label="Data for AFGen: Whole-Function Fuzzing for Applications and Libraries.">Data</a>
+      
+    </div>
+    
+  </div>
+</article>
+
+
+
+<article class="publication" id="htfuzz-2022" aria-labelledby="title-htfuzz-2022" data-year="2022" data-topics="fuzzing" data-search="htfuzz: heap operation sequence sensitive fuzzing. yuanping yu, xiangkun jia, yuwei liu, yanhao wang, qian sang, chao zhang, purui su the 38th ieee/acm international conference on automated software engineering ase 2022 ccf-a">
+  <aside class="publication__venue" aria-label="Venue and year">
+    <span class="publication__venue-name">ASE</span>
+    <span class="publication__year">2022</span>
+  </aside>
+  <div class="publication__body">
+    <h3 class="publication__title" id="title-htfuzz-2022">HTFuzz: Heap Operation Sequence Sensitive Fuzzing.</h3>
+    <p class="publication__authors">Yuanping Yu, <strong>Xiangkun Jia</strong>, Yuwei Liu, Yanhao Wang, Qian Sang, Chao Zhang, Purui Su</p>
+    <p class="publication__meta"><span>The 38th IEEE/ACM International Conference on Automated Software Engineering, 2022</span><span class="publication__classification">CCF-A</span></p>
+    
+    <div class="publication__links" aria-label="Publication resources">
+      
+      <a class="resource-link" href="https://github.com/TCA-ISCAS/HTFuzz" aria-label="Code for HTFuzz: Heap Operation Sequence Sensitive Fuzzing.">Code</a>
+      
+    </div>
+    
+  </div>
+</article>
+
+
+
+<article class="publication" id="tortoisefuzz-2020" aria-labelledby="title-tortoisefuzz-2020" data-year="2020" data-topics="fuzzing" data-search="not all coverage measurements are equal: fuzzing by coverage accounting for input prioritization. yanhao wang, xiangkun jia, yuwei liu, kyle zeng, tiffany bao, dinghao wu, purui su the network and distributed system security symposium ndss 2020 ccf-a">
+  <aside class="publication__venue" aria-label="Venue and year">
+    <span class="publication__venue-name">NDSS</span>
+    <span class="publication__year">2020</span>
+  </aside>
+  <div class="publication__body">
+    <h3 class="publication__title" id="title-tortoisefuzz-2020">Not All Coverage Measurements Are Equal: Fuzzing by Coverage Accounting for Input Prioritization.</h3>
+    <p class="publication__authors">Yanhao Wang, <strong>Xiangkun Jia</strong>, Yuwei Liu, Kyle Zeng, Tiffany Bao, Dinghao Wu, Purui Su</p>
+    <p class="publication__meta"><span>The Network and Distributed System Security Symposium, 2020</span><span class="publication__classification">CCF-A</span></p>
+    
+    <div class="publication__links" aria-label="Publication resources">
+      
+      <a class="resource-link" href="/old-version/papers/ndss20-fall-paper422.pdf" aria-label="Paper for Not All Coverage Measurements Are Equal: Fuzzing by Coverage Accounting for Input Prioritization.">Paper</a>
+      
+      <a class="resource-link" href="https://github.com/TCA-ISCAS/TortoiseFuzz" aria-label="Code for Not All Coverage Measurements Are Equal: Fuzzing by Coverage Accounting for Input Prioritization.">Code</a>
+      
+    </div>
+    
+  </div>
+</article>
+
+
+
+<article class="publication" id="heap-overflow-2017" aria-labelledby="title-heap-overflow-2017" data-year="2017" data-topics="fuzzing" data-search="towards efficient heap overflow discovery. xiangkun jia, chao zhang, purui su, yi yang, huafeng huang, dengguo feng the 26th usenix security symposium usenix security 2017 ccf-a">
+  <aside class="publication__venue" aria-label="Venue and year">
+    <span class="publication__venue-name">USENIX Security</span>
+    <span class="publication__year">2017</span>
+  </aside>
+  <div class="publication__body">
+    <h3 class="publication__title" id="title-heap-overflow-2017">Towards Efficient Heap Overflow Discovery.</h3>
+    <p class="publication__authors"><strong>Xiangkun Jia</strong>, Chao Zhang, Purui Su, Yi Yang, Huafeng Huang, Dengguo Feng</p>
+    <p class="publication__meta"><span>The 26th USENIX Security Symposium, 2017</span><span class="publication__classification">CCF-A</span></p>
+    
+    <div class="publication__links" aria-label="Publication resources">
+      
+      <a class="resource-link" href="/old-version/papers/sec17-jia.pdf" aria-label="Paper for Towards Efficient Heap Overflow Discovery.">Paper</a>
+      
+    </div>
+    
+  </div>
+</article>
+
+    </div>
+    <p class="author-note"><sup>*</sup> Corresponding author.</p>
+  </section>
+
+  
+
+  <section class="content-section services-section" id="academic-services" aria-labelledby="services-title">
+    <span class="legacy-anchor" id="-academic-services" aria-hidden="true"></span>
+    <div class="section-heading"><h2 id="services-title">Academic services</h2></div>
+    <div class="service-row">
+      <h3>Program committees</h3>
+      <div>
+        <ul class="committee-list">
+          <li><strong>ACM CCS</strong><span>2026, 2025, 2024, 2019</span></li>
+          <li><strong>USENIX Security</strong><span>2027, 2026, 2024</span></li>
+          <li><strong>NDSS</strong><span>2027, 2026</span></li>
+          <li><strong>FC</strong><span>2026, 2025</span></li>
+          <li><strong>ACNS</strong><span>2026, 2023</span></li>
+          <li><strong>RAID</strong><span>2026, 2017</span></li>
+          <li><strong>AsiaCCS</strong><span>2025, 2021</span></li>
+          <li><strong>FUZZING</strong><span>2025</span></li>
+          <li><strong>ASE</strong><span>2024</span></li>
+          <li><strong>SANER</strong><span>2024</span></li>
+        </ul>
+        <p class="service-note">ACM CCS 2025 Top Reviewer</p>
+      </div>
+    </div>
+    <div class="service-row"><h3>Editorial service</h3><p>Youth Editor, <em>Chinese Journal of Network and Information Security</em> and <em>Journal of Cybersecurity</em>.</p></div>
+    <div class="service-row"><h3>Journal reviewing</h3><p>IEEE TIFS, IEEE TDSC, IEEE TNSM, ACM TOSEM, IEEE TSE, Elsevier IST, Elsevier JSS, <em>Chinese Journal of Computers</em>, <em>Journal of Software</em>, and <em>Chinese Journal of Electronics</em>.</p></div>
+    <!-- <div class="service-row"><h3>Earlier service</h3><details class="inline-details"><summary>Sub-reviewer &amp; student PC</summary><p>SecureComm 2023; ACNS 2023; AsiaCCS 2021; ICICS 2021, 2020; CCS 2019; CNS 2019; IEEE S&amp;P 2018; CSET 2017; RAID 2017; VARA 2017; CODASPY 2016.</p></details></div> -->
+  </section>
+
+  <section class="content-section honors-section" id="honors" aria-labelledby="honors-title">
+    <span class="legacy-anchor" id="-honors-and-awards" aria-hidden="true"></span>
+    <div class="section-heading"><h2 id="honors-title">Honors &amp; awards</h2></div>
+    <ul class="honors-list">
+      <li><span>Distinguished Young Scholars of ISCAS</span><span class="honor-kind">Research support</span></li>
+      <li><span>Youth Innovation Promotion Association, CAS</span><span class="honor-kind">Research support</span></li>
+      <li><span>Outstanding Young Scholars of ISCAS</span><span class="honor-kind">Research support</span></li>
+      <li><span>First Prize, “LongJianBei” RHG AUTOPWN</span><span class="honor-kind">Competition</span></li>
+      <li><span>First Prize, “ZongHengBei” RHG AUTOPWN</span><span class="honor-kind">Competition</span></li>
+      <li><span>Third Prize, BCTF AUTOPWN, founded by Baidu</span><span class="honor-kind">Competition</span></li>
+      <li><span>Internet Security Scholarship, China Internet Development Foundation</span><span class="honor-kind">Personal Honor</span></li>
+      <li><span>National Scholarship</span><span class="honor-kind">Personal Honor</span></li>
+      <li><span>Excellent Graduate of Heilongjiang Province, China</span><span class="honor-kind">Personal Honor</span></li>
+    </ul>
+  </section>
+
+  <!-- <section class="contact-section" id="contact" aria-labelledby="contact-title">
+    <div><p class="eyebrow">Get in touch</p><h2 id="contact-title">Contact</h2><p>Institute of Software, Chinese Academy of Sciences<br>Beijing, China</p></div>
+    <a class="contact-email" href="mailto:xiangkun@iscas.ac.cn">xiangkun@iscas.ac.cn <span aria-hidden="true">↗</span></a>
+  </section> -->
+</div>
+</main>
+    <footer class="site-footer">
+  <div class="container footer-inner">
+    <p>&copy; 2026 Xiangkun Jia <span class="footer-dot" aria-hidden="true">·</span> <span lang="zh-CN">贾相堃</span></p>
+    <p>Institute of Software, Chinese Academy of Sciences</p>
+    <a href="/#about-me">Back to top <span aria-hidden="true">↑</span></a>
+  </div>
+</footer>
+
+    <script src="/assets/js/site.js" defer></script>
+
+
+  </body>
+</html>
